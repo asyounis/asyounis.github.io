@@ -52,6 +52,30 @@ p {
 }
 
 
+#projects {
+	min-height: auto;
+}
+
+.project {
+	max-width: 780px;
+	margin: 0 auto;
+}
+
+.project h4 {
+	color: inherit;
+	font-weight: 700;
+}
+
+.project-images {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	margin: 0 0 20px;
+}
+
+.project-images img {
+	width: 100%;
+}
+
 /* Navigation bar */
 nav {
 	background-color: #ec3e13;
